@@ -1,0 +1,226 @@
+{
+  "name": "Casa Gran Hermano Virtual 2026",
+  "orientation": "isometric",
+  "grid": {
+    "cols": 16,
+    "rows": 16,
+    "tileWidth": 64,
+    "tileHeight": 32,
+    "originX": 500,
+    "originY": 70
+  },
+  "rooms": [
+    {
+      "id": "living",
+      "name": "Living Central GH",
+      "tile": "tile_wood",
+      "description": "Lugar de reunión y convivencia"
+    },
+    {
+      "id": "bedroom",
+      "name": "Dormitorio de la Casa",
+      "tile": "tile_bedroom",
+      "bounds": { "colMin": 0, "colMax": 6, "rowMin": 0, "rowMax": 5 },
+      "needBoost": "energy",
+      "description": "Descansar y dormir para recuperar energía"
+    },
+    {
+      "id": "bathroom",
+      "name": "Baño Principal",
+      "tile": "tile_bathroom",
+      "bounds": { "colMin": 0, "colMax": 2, "rowMin": 6, "rowMax": 8 },
+      "needBoost": "hygiene",
+      "description": "Ducha y aseo para recuperar higiene"
+    },
+    {
+      "id": "kitchen",
+      "name": "Cocina y Comedor",
+      "tile": "tile_kitchen",
+      "bounds": { "colMin": 0, "colMax": 6, "rowMin": 9, "rowMax": 15 },
+      "needBoost": "hunger",
+      "description": "Cocinar y comer para recuperar hambre"
+    },
+    {
+      "id": "patio",
+      "name": "Patio y Jardín Exterior",
+      "tile": "tile_grass",
+      "bounds": { "colMin": 9, "colMax": 15, "rowMin": 0, "rowMax": 8 },
+      "needBoost": "social",
+      "description": "Aire libre y relajación"
+    },
+    {
+      "id": "pool",
+      "name": "Piscina de la Casa",
+      "tile": "tile_water",
+      "bounds": { "colMin": 10, "colMax": 14, "rowMin": 2, "rowMax": 6 },
+      "needBoost": "social",
+      "description": "Nadar y refrescarse"
+    },
+    {
+      "id": "confessional_wing",
+      "name": "Puerta del Confesionario",
+      "tile": "tile_carpet",
+      "bounds": { "colMin": 9, "colMax": 15, "rowMin": 9, "rowMax": 15 },
+      "description": "Entrada a la sala privada de nominación"
+    }
+  ],
+  "furniture": [
+    {
+      "id": "sofa1",
+      "type": "sillon",
+      "room": "living",
+      "texture": "club_sofa",
+      "col": 4,
+      "row": 5,
+      "originX": 0.5,
+      "originY": 0.65,
+      "offsetY": -6,
+      "depthOffset": 10,
+      "label": "Sillón Club de Convivencia"
+    },
+    {
+      "id": "sofa2",
+      "type": "sillon",
+      "room": "living",
+      "texture": "club_sofa",
+      "col": 6,
+      "row": 5,
+      "originX": 0.5,
+      "originY": 0.65,
+      "offsetY": -6,
+      "depthOffset": 10,
+      "label": "Sillón Club Secundario"
+    },
+    {
+      "id": "tv",
+      "type": "tv",
+      "room": "living",
+      "texture": "tv_luxus",
+      "col": 5,
+      "row": 2,
+      "originX": 0.5,
+      "originY": 0.6,
+      "offsetY": -12,
+      "depthOffset": 12,
+      "label": "Pantalla Transmisión Gran Hermano"
+    },
+    {
+      "id": "plant_living",
+      "type": "planta",
+      "room": "living",
+      "texture": "plant_pineapple",
+      "col": 7,
+      "row": 2,
+      "originX": 0.5,
+      "originY": 0.7,
+      "offsetY": -8,
+      "depthOffset": 8,
+      "label": "Planta del Living"
+    },
+    {
+      "id": "bed1",
+      "type": "cama",
+      "room": "bedroom",
+      "texture": "bed_polyfon",
+      "col": 2,
+      "row": 2,
+      "originX": 0.5,
+      "originY": 0.7,
+      "offsetY": -10,
+      "depthOffset": 12,
+      "label": "Cama Doble del Dormitorio"
+    },
+    {
+      "id": "bed2",
+      "type": "cama",
+      "room": "bedroom",
+      "texture": "bed_polyfon",
+      "col": 5,
+      "row": 2,
+      "originX": 0.5,
+      "originY": 0.7,
+      "offsetY": -10,
+      "depthOffset": 12,
+      "label": "Cama Doble del Dormitorio"
+    },
+    {
+      "id": "bath_tub",
+      "type": "ducha",
+      "room": "bathroom",
+      "texture": "bath",
+      "col": 1,
+      "row": 7,
+      "originX": 0.5,
+      "originY": 0.7,
+      "offsetY": -8,
+      "depthOffset": 10,
+      "label": "Ducha / Bañera de la Casa"
+    },
+    {
+      "id": "toilet_bowl",
+      "type": "inodoro",
+      "room": "bathroom",
+      "texture": "toilet",
+      "col": 0,
+      "row": 8,
+      "originX": 0.5,
+      "originY": 0.7,
+      "offsetY": -6,
+      "depthOffset": 8,
+      "label": "Inodoro del Baño"
+    },
+    {
+      "id": "fridge",
+      "type": "cocina",
+      "room": "kitchen",
+      "texture": "fridge",
+      "col": 1,
+      "row": 11,
+      "originX": 0.5,
+      "originY": 0.75,
+      "offsetY": -10,
+      "depthOffset": 10,
+      "label": "Heladera de Gran Hermano"
+    },
+    {
+      "id": "oven",
+      "type": "cocina",
+      "room": "kitchen",
+      "texture": "ktchn_oven",
+      "col": 3,
+      "row": 11,
+      "originX": 0.5,
+      "originY": 0.7,
+      "offsetY": -8,
+      "depthOffset": 8,
+      "label": "Cocina y Anafe"
+    },
+    {
+      "id": "throne_door",
+      "type": "confesionario",
+      "room": "confessional_wing",
+      "texture": "throne",
+      "col": 12,
+      "row": 12,
+      "originX": 0.5,
+      "originY": 0.75,
+      "offsetY": -10,
+      "depthOffset": 12,
+      "label": "Entrada al Confesionario de GH"
+    },
+    {
+      "id": "duck",
+      "type": "patito",
+      "room": "pool",
+      "texture": "duck",
+      "col": 12,
+      "row": 4,
+      "originX": 0.5,
+      "originY": 0.5,
+      "offsetY": -6,
+      "depthOffset": 6,
+      "label": "Patito de Goma",
+      "animated": true
+    }
+  ]
+}
